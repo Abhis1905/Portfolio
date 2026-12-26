@@ -3,10 +3,10 @@ import "./index.css";
 import photo from "./assets/abhishek.png";
 
 const ROLES = ["Full Stack Engineer","Backend Developer","ML Engineer","Java + Spring Boot","Open Source Builder","Problem Solver"];
-const MARQUEE_ITEMS = ["JAVA","SPRING BOOT","PYTHON","FLASK","REACT","POSTGRESQL","SCIKIT-LEARN","REST APIs","ML ENGINEER","FULL STACK","OPEN SOURCE","DSA","VERCEL","RAILWAY","CARDIOSCAN"];
+const MARQUEE_ITEMS = ["JAVA","SPRING BOOT","PYTHON","FASTAPI","REACT","POSTGRESQL","SCIKIT-LEARN","REST APIs","ML ENGINEER","FULL STACK","OPEN SOURCE","DSA","VERCEL","RAILWAY","CARDIOSCAN"];
 const SKILLS = {
   "Languages & Frameworks": [
-    {name:"Java",pct:85},{name:"Spring Boot",pct:80},{name:"Python",pct:82},{name:"Flask / REST APIs",pct:83},{name:"React / Next.js",pct:76},
+    {name:"Java",pct:85},{name:"Spring Boot",pct:80},{name:"Python",pct:82},{name:"FastAPI / REST APIs",pct:83},{name:"React / Next.js",pct:76},
   ],
   "ML & Infrastructure": [
     {name:"scikit-learn",pct:80},{name:"NumPy / Pandas",pct:78},{name:"PostgreSQL / SQL",pct:74},{name:"Git / GitHub",pct:88},{name:"Vercel / Railway",pct:80},
@@ -15,7 +15,7 @@ const SKILLS = {
 const TAGS = ["DSA","OOP","DBMS","System Design","JWT Auth","SHAP Explainability","LLM APIs","Framer Motion","MVC Architecture","Competitive Programming","Groq API"];
 const EXP = [
   {when:"FEB 2026 · IN PROGRESS",role:"NaturalApp Builder",where:"Personal Project · Full Stack",body:"Building a natural language to web app platform. Java + Spring Boot backend with prompt pipelines, version control workflows, and automated deployment — inspired by Lovable.dev.",tech:["Java","Spring Boot","REST APIs","PostgreSQL"]},
-  {when:"2025 – 2026",role:"CardioScan",where:"Personal Project · Full Stack ML · Live",body:"End-to-end ML app predicting heart disease with 98.54% accuracy. React 18, Flask, scikit-learn ensemble, SHAP explainability, JWT auth, PostgreSQL, Llama 3.3 70B chatbot via Groq.",tech:["React","Flask","scikit-learn","PostgreSQL","Railway","Vercel"]},
+  {when:"2025 – 2026",role:"CardioScan",where:"Personal Project · Full Stack ML · Live",body:"End-to-end heart disease risk assessment app. React 18, FastAPI, four scikit-learn models, SHAP explainability, JWT authentication, PostgreSQL, and a Groq-powered chatbot.",tech:["React","FastAPI","scikit-learn","PostgreSQL","Railway","Vercel"]},
   {when:"2026 – PRESENT",role:"General Secretary",where:"Literary Society · CV Raman Global University",body:"Leading student initiatives and organizing inter-college literary events as General Secretary. Managing cross-functional teams, driving campus engagement, and developing strong communication and leadership capabilities.",tech:["Leadership","Team Management","Communication"]},
   {when:"AUG 2025",role:"Smart Agri Dashboard",where:"Personal Project · Full Stack · Live on Netlify",body:"Real-time agriculture analytics platform. Weather APIs, commodity price feeds, crop health monitoring, and government scheme data in one interactive dashboard.",tech:["React","Python","APIs","Netlify"]},
   {when:"AUG 2024 – PRESENT",role:"B.Tech Computer Science",where:"CV Raman Global University, Bhubaneswar",body:"Studying DSA, OOP, DBMS, OS, and Computer Networks. Actively shipping projects alongside coursework and grinding competitive programming.",tech:["DSA","OOP","DBMS","OS"]},
@@ -103,7 +103,7 @@ function Hero(){
           </a>
         </div>
         <div className="flex gap-0 border-t border-[var(--wire)] pt-8 fade-up" style={{animationDelay:"1.1s"}}>
-          {[["3","LIVE PROJECTS"],["98.5%","ML ACCURACY"],["51","DSA SOLVED"]].map(([n,l])=>(<div key={l} className="pr-9 mr-9 border-r border-[var(--wire)] last:border-0 last:mr-0 last:pr-0"><div className="font-display text-[36px] text-[var(--or)] leading-none tracking-[-1px]">{n}</div><div className="font-mono text-[10px] text-[var(--muted)] mt-0.5 tracking-[0.5px]">{l}</div></div>))}
+          {[["3","LIVE PROJECTS"],["4","ML MODELS"],["51","DSA SOLVED"]].map(([n,l])=>(<div key={l} className="pr-9 mr-9 border-r border-[var(--wire)] last:border-0 last:mr-0 last:pr-0"><div className="font-display text-[36px] text-[var(--or)] leading-none tracking-[-1px]">{n}</div><div className="font-mono text-[10px] text-[var(--muted)] mt-0.5 tracking-[0.5px]">{l}</div></div>))}
         </div>
       </div>
       <div className="hidden md:block relative z-10 flex-shrink-0">
@@ -130,7 +130,7 @@ function About(){
   const facts=[
     {icon:"🎓",title:"CV Raman Global University",sub:"B.Tech CS · Bhubaneswar, Odisha"},
     {icon:"⚙️",title:"Backend Engineer",sub:"Java · Spring Boot · REST APIs · PostgreSQL"},
-    {icon:"🧠",title:"ML & Full Stack",sub:"Python · Flask · React · scikit-learn · Cloud"},
+    {icon:"🧠",title:"ML & Full Stack",sub:"Python · FastAPI · React · scikit-learn · Cloud"},
     {icon:"⚔️",title:"DSA Grinder",sub:"51 solved · 17 Hard · Codeforces 593"},
     {icon:"🔓",title:"Open Source",sub:"CardioScan · MIT License · Production deployed"},
     {icon:"📖",title:"General Secretary",sub:"Literary Society · CV Raman Global University"},
@@ -183,9 +183,9 @@ function Projects(){
         <div className="p-11 bg-[var(--ink3)]">
           <div className="flex items-center gap-2 font-mono text-[10px] text-[var(--or)] tracking-[2px] uppercase mb-4">01 · Featured <span className="mit-badge">MIT LICENSE</span></div>
           <div className="font-display mb-2.5" style={{fontSize:"clamp(30px,4vw,50px)",letterSpacing:"-1px"}}>CardioScan</div>
-          <p className="text-[var(--muted)] text-sm leading-[1.8] mb-5">AI-powered heart disease prediction. 13 clinical features, ensemble of 3 ML models, risk score in under 2 seconds — with SHAP explainability and a Llama 3.3 70B chatbot.</p>
-          <div className="flex flex-wrap gap-2 mb-5">{["98.54% Accuracy","<2s Prediction","3 ML Models","8 Languages","AUC-ROC 0.99"].map(m=>(<span key={m} className="font-mono text-[11px] text-[var(--or)] bg-[rgba(255,107,43,0.06)] border border-[rgba(255,107,43,0.15)] rounded-sm px-2.5 py-1">{m}</span>))}</div>
-          <div className="flex flex-wrap gap-1.5 mb-6">{["React 18","Flask","scikit-learn","SHAP","PostgreSQL","Framer Motion","Groq/Llama 3.3","Railway","Vercel","JWT"].map(t=><Tag key={t}>{t}</Tag>)}</div>
+          <p className="text-[var(--muted)] text-sm leading-[1.8] mb-5">Heart disease risk assessment using 13 clinical features and four scikit-learn models, with SHAP explainability and a Groq-powered chatbot.</p>
+          <div className="flex flex-wrap gap-2 mb-5">{["13 Clinical Features","4 ML Models","SHAP Explainability","Risk Assessment"].map(m=>(<span key={m} className="font-mono text-[11px] text-[var(--or)] bg-[rgba(255,107,43,0.06)] border border-[rgba(255,107,43,0.15)] rounded-sm px-2.5 py-1">{m}</span>))}</div>
+          <div className="flex flex-wrap gap-1.5 mb-6">{["React 18","FastAPI","scikit-learn","SHAP","PostgreSQL","Framer Motion","Groq/Llama 3.3","Railway","Vercel","PyJWT","Argon2id"].map(t=><Tag key={t}>{t}</Tag>)}</div>
           <div className="flex gap-4">
             <a href="https://cardio-scan-lac.vercel.app/" target="_blank" rel="noreferrer" className="font-mono text-xs text-[var(--muted)] no-underline hover:text-[var(--or)] transition-colors">↗ Live Demo</a>
             <a href="https://github.com/Abhis1905/CardioScan" target="_blank" rel="noreferrer" className="font-mono text-xs text-[var(--muted)] no-underline hover:text-[var(--or)] transition-colors">○ GitHub</a>
@@ -284,7 +284,7 @@ function Contact(){
           </div>
         </div>
         <form onSubmit={handleSubmit} className="flex flex-col gap-3.5">
-          <input type="hidden" name="access_key" value="46df17fe-1833-4379-9114-b05dc0018d8b"/>
+          <input type="hidden" name="access_key" value={process.env.REACT_APP_WEB3FORMS_ACCESS_KEY || ""}/>
           <input type="hidden" name="subject" value="New message from portfolio"/>
           <div className="grid grid-cols-2 gap-3.5">
             <div><label className="font-mono text-[10px] text-[var(--muted)] tracking-[1.5px] uppercase block mb-1.5">Name</label><input name="name" required className="w-full bg-[var(--ink3)] border border-[var(--wire)] rounded-sm px-3.5 py-3 text-[var(--text)] text-sm font-[inherit] outline-none focus:border-[var(--or)] transition-colors placeholder:text-[var(--muted2)]" placeholder="Your name"/></div>
